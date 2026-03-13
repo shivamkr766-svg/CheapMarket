@@ -1,0 +1,337 @@
+*{margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, Helvetica, sans-serif;}
+
+  /* HEADER */
+.header{
+    height:70px;
+    background: #fff;
+    display:flex;
+    align-items:center;
+    padding:0 300px;
+    gap:40px;
+    box-shadow:0 2px 6px rgba(0,0,0,.08);
+    position:sticky;
+    top:0;
+    z-index:100;}
+
+li{width:20%;float:left;}
+ul{width:70%;list-style:none;font-size:22px;line-height:40px;}
+
+a{text-decoration:none;color:black;}
+a:hover{font-size:24px;color:red;transition:0.3s;}
+a:active{color:blue;}
+
+/* Login-Logout*/
+#log_page{size:20px;position:relative;left:340px;font-family:Arial, Helvetica, sans-serif;float:left;}
+#log_page:hover{font-size:18px;color:blue;}
+#log-btn{border:none;color:blue;}
+
+/* BANNER */
+.home-banner{width:100%;height:450px;background-image:url('banner_new.jpg');background-size:cover;background-repeat:no-repeat;float:left;}
+
+/* SECTION */
+section{width:100%;height:3500px;background-color:burlywood;position:relative;top:40px;margin:0px;float:left;}
+
+.cart-btn{width:190px;height:20px;background-color:#ff3f6c;position:relative;top:60px;font-size:20px;border:none;border-radius:30px 30px 30px 30px;float:left;}
+.cart-btn:hover{height:25px;font-size:22px;transition:0.3s;float:left;}
+
+
+.wishlist-btn{width:30px;height:30px;position:relative;left:158px;top:5px;background-color:white;border:none;border-radius:50%;float:left;}
+
+.product-info{position:relative;left:10px;bottom:30px;float:left;}
+/*MALE Product*/
+#row1{width:100%;height:400px;position:relative;top:30px;float:left;}
+
+.product-1{width:190px;height:370px;background-color:#fff;position:relative;left:10px;top:10px;float:left;}
+.men1-up{width:100%;height:270px;background-image:url('1.jfif');background-size:cover;background-repeat:no-repeat;float:left;}
+.men1-up:hover{width:190px;height:250px;background-image:url('2.jfif');background-size:cover;background-repeat:no-repeat;transition:0.3s;float:left;}
+.men1-down{width:100%;height:100px;background-color:#fff;position:relative;top:270px;float:left;}
+
+.product-2{width:190px;height:370px;background-color:#fff;position:relative;left:30px;top:10px;float:left;}
+.men2-up{width:100%;height:270px;background-image:url('3.jfif');background-size:cover;background-repeat:no-repeat;float:left;}
+.men2-up:hover{width:190px;height:250px;background-image:url('4.jfif');background-size:cover;background-repeat:no-repeat;transition:0.3s;float:left;}
+.men2-down{width:100%;height:100px;background-color:#fff;position:relative;top:270px;float:left;}
+
+.product-3{width:190px;height:370px;background-color:#fff;position:relative;left:50px;top:10px;float:left;}
+.men3-up{width:100%;height:270px;background-image:url('5.jfif');background-size:cover;background-repeat:no-repeat;float:left;}
+.men3-up:hover{width:190px;height:250px;background-image:url('6.jfif');background-size:cover;background-repeat:no-repeat;transition:0.3s;float:left;}
+.men3-down{width:100%;height:100px;background-color:#fff;position:relative;top:270px;float:left;}
+
+.product-4{width:190px;height:370px;background-color:#fff;position:relative;left:70px;top:10px;float:left;}
+.men4-up{width:100%;height:270px;background-image:url('7.jfif');background-size:cover;background-repeat:no-repeat;float:left;}
+.men4-up:hover{width:190px;height:250px;background-image:url('8.jfif');background-size:cover;background-repeat:no-repeat;transition:0.3s;float:left;}
+.men4-down{width:100%;height:100px;background-color:#fff;position:relative;top:270px;float:left;}
+
+.product-5{width:190px;height:370px;background-color:#fff;position:relative;left:90px;top:10px;float:left;}
+.men5-up{width:100%;height:270px;background-image:url('9.jfif');background-size:cover;background-repeat:no-repeat;float:left;}
+.men5-up:hover{width:190px;height:250px;background-image:url('10.jfif');background-size:cover;background-repeat:no-repeat;transition:0.3s;float:left;}
+.men5-down{width:100%;height:100px;background-color:#fff;position:relative;top:270px;float:left;}
+
+.product-6{width:190px;height:370px;background-color:#fff;position:relative;left:110px;top:10px;float:left;}
+.men6-up{width:100%;height:270px;background-image:url('11.jfif');background-size:cover;background-repeat:no-repeat;float:left;}
+.men6-up:hover{width:190px;height:250px;background-image:url('12.jfif');background-size:cover;background-repeat:no-repeat;transition:0.3s;float:left;}
+.men6-down{width:100%;height:100px;background-color:#fff;position:relative;top:270px;float:left;}
+
+#row2{width:100%;height:400px;position:relative;top:60px;float:left;}
+
+.product-7{width:190px;height:370px;background-color:#fff;position:relative;left:10px;top:10px;float:left;}
+.men7-up{width:100%;height:270px;background-image:url('13.jfif');background-size:cover;background-repeat:no-repeat;float:left;}
+.men7-up:hover{width:190px;height:250px;background-image:url('14.jfif');background-size:cover;background-repeat:no-repeat;transition:0.3s;float:left;}
+.men7-down{width:100%;height:100px;background-color:#fff;position:relative;top:270px;float:left;}
+
+.product-8{width:190px;height:370px;background-color:#fff;position:relative;left:30px;top:10px;float:left;}
+.men8-up{width:100%;height:270px;background-image:url('15.jfif');background-size:cover;background-repeat:no-repeat;float:left;}
+.men8-up:hover{width:190px;height:250px;background-image:url('16.jfif');background-size:cover;background-repeat:no-repeat;transition:0.3s;float:left;}
+.men8-down{width:100%;height:100px;background-color:#fff;position:relative;top:270px;float:left;}
+
+.product-9{width:190px;height:370px;background-color:#fff;position:relative;left:50px;top:10px;float:left;}
+.men9-up{width:100%;height:270px;background-image:url('17.jfif');background-size:cover;background-repeat:no-repeat;float:left;}
+.men9-up:hover{width:190px;height:250px;background-image:url('18.jfif');background-size:cover;background-repeat:no-repeat;transition:0.3s;float:left;}
+.men9-down{width:100%;height:100px;background-color:#fff;position:relative;top:270px;float:left;}
+
+.product-10{width:190px;height:370px;background-color:#fff;position:relative;left:70px;top:10px;float:left;}
+.men10-up{width:100%;height:270px;background-image:url('19.jfif');background-size:cover;background-repeat:no-repeat;float:left;}
+.men10-up:hover{width:190px;height:250px;background-image:url('20.jfif');background-size:cover;background-repeat:no-repeat;transition:0.3s;float:left;}
+.men10-down{width:100%;height:100px;background-color:#fff;position:relative;top:270px;float:left;}
+
+.product-11{width:190px;height:370px;background-color:#fff;position:relative;left:90px;top:10px;float:left;}
+.men11-up{width:100%;height:270px;background-image:url('21.jfif');background-size:cover;background-repeat:no-repeat;float:left;}
+.men11-up:hover{width:190px;height:250px;background-image:url('22.jfif');background-size:cover;background-repeat:no-repeat;transition:0.3s;float:left;}
+.men11-down{width:100%;height:100px;background-color:#fff;position:relative;top:270px;float:left;}
+
+.product-12{width:190px;height:370px;background-color:#fff;position:relative;left:110px;top:10px;float:left;}
+.men12-up{width:100%;height:270px;background-image:url('23.jfif');background-size:cover;background-repeat:no-repeat;float:left;}
+.men12-up:hover{width:190px;height:250px;background-image:url('24.jfif');background-size:cover;background-repeat:no-repeat;transition:0.3s;float:left;}
+.men12-down{width:100%;height:100px;background-color:#fff;position:relative;top:270px;float:left;}
+
+#row3{width:100%;height:400px;position:relative;top:90px;float:left;}
+
+.product-13{width:190px;height:370px;background-color:#fff;position:relative;left:10px;top:10px;float:left;}
+.men13-up{width:100%;height:270px;background-image:url('25.jfif');background-size:cover;background-repeat:no-repeat;float:left;}
+.men13-up:hover{width:190px;height:250px;background-image:url('26.jfif');background-size:cover;background-repeat:no-repeat;transition:0.3s;float:left;}
+.men13-down{width:100%;height:100px;background-color:#fff;position:relative;top:270px;float:left;}
+
+.product-14{width:190px;height:370px;background-color:#fff;position:relative;left:30px;top:10px;float:left;}
+.men14-up{width:100%;height:270px;background-image:url('27.jfif');background-size:cover;background-repeat:no-repeat;float:left;}
+.men14-up:hover{width:190px;height:250px;background-image:url('28.jfif');background-size:cover;background-repeat:no-repeat;transition:0.3s;float:left;}
+.men14-down{width:100%;height:100px;background-color:#fff;position:relative;top:270px;float:left;}
+
+.product-15{width:190px;height:370px;background-color:#fff;position:relative;left:50px;top:10px;float:left;}
+.men15-up{width:100%;height:270px;background-image:url('29.jfif');background-size:cover;background-repeat:no-repeat;float:left;}
+.men15-up:hover{width:190px;height:250px;background-image:url('30.jfif');background-size:cover;background-repeat:no-repeat;transition:0.3s;float:left;}
+.men15-down{width:100%;height:100px;background-color:#fff;position:relative;top:270px;float:left;}
+
+.product-16{width:190px;height:370px;background-color:#fff;position:relative;left:70px;top:10px;float:left;}
+.men16-up{width:100%;height:270px;background-image:url('31.jfif');background-size:cover;background-repeat:no-repeat;float:left;}
+.men16-up:hover{width:190px;height:250px;background-image:url('32.jfif');background-size:cover;background-repeat:no-repeat;transition:0.3s;float:left;}
+.men16-down{width:100%;height:100px;background-color:#fff;position:relative;top:270px;float:left;}
+
+.product-17{width:190px;height:370px;background-color:#fff;position:relative;left:90px;top:10px;float:left;}
+.men17-up{width:100%;height:270px;background-image:url('33.jfif');background-size:cover;background-repeat:no-repeat;float:left;}
+.men17-up:hover{width:190px;height:250px;background-image:url('34.jfif');background-size:cover;background-repeat:no-repeat;transition:0.3s;float:left;}
+.men17-down{width:100%;height:100px;background-color:#fff;position:relative;top:270px;float:left;}
+
+.product-18{width:190px;height:370px;background-color:#fff;position:relative;left:110px;top:10px;float:left;}
+.men18-up{width:100%;height:270px;background-image:url('35.jfif');background-size:cover;background-repeat:no-repeat;float:left;}
+.men18-up:hover{width:190px;height:250px;background-image:url('36.jfif');background-size:cover;background-repeat:no-repeat;transition:0.3s;float:left;}
+.men18-down{width:100%;height:100px;background-color:#fff;position:relative;top:270px;float:left;}
+
+#row4{width:100%;height:400px;position:relative;top:110px;float:left;}
+
+.product-19{width:190px;height:370px;background-color:#fff;position:relative;left:10px;top:10px;float:left;}
+.men19-up{width:100%;height:270px;background-image:url('37.jfif');background-size:cover;background-repeat:no-repeat;float:left;}
+.men19-up:hover{width:190px;height:250px;background-image:url('38.jfif');background-size:cover;background-repeat:no-repeat;transition:0.3s;float:left;}
+.men19-down{width:100%;height:100px;background-color:#fff;position:relative;top:270px;float:left;}
+
+.product-20{width:190px;height:370px;background-color:#fff;position:relative;left:30px;top:10px;float:left;}
+.men20-up{width:100%;height:270px;background-image:url('39.jfif');background-size:cover;background-repeat:no-repeat;float:left;}
+.men20-up:hover{width:190px;height:250px;background-image:url('40.jfif');background-size:cover;background-repeat:no-repeat;transition:0.3s;float:left;}
+.men20-down{width:100%;height:100px;background-color:#fff;position:relative;top:270px;float:left;}
+
+.product-21{width:190px;height:370px;background-color:#fff;position:relative;left:50px;top:10px;float:left;}
+.men21-up{width:100%;height:270px;background-image:url('41.jfif');background-size:cover;background-repeat:no-repeat;float:left;}
+.men21-up:hover{width:190px;height:250px;background-image:url('42.jfif');background-size:cover;background-repeat:no-repeat;transition:0.3s;float:left;}
+.men21-down{width:100%;height:100px;background-color:#fff;position:relative;top:270px;float:left;}
+
+.product-22{width:190px;height:370px;background-color:#fff;position:relative;left:70px;top:10px;float:left;}
+.men22-up{width:100%;height:270px;background-image:url('43.jfif');background-size:cover;background-repeat:no-repeat;float:left;}
+.men22-up:hover{width:190px;height:250px;background-image:url('44.jfif');background-size:cover;background-repeat:no-repeat;transition:0.3s;float:left;}
+.men22-down{width:100%;height:100px;background-color:#fff;position:relative;top:270px;float:left;}
+
+.product-23{width:190px;height:370px;background-color:#fff;position:relative;left:90px;top:10px;float:left;}
+.men23-up{width:100%;height:270px;background-image:url('45.jfif');background-size:cover;background-repeat:no-repeat;float:left;}
+.men23-up:hover{width:190px;height:250px;background-image:url('46.jfif');background-size:cover;background-repeat:no-repeat;transition:0.3s;float:left;}
+.men23-down{width:100%;height:100px;background-color:#fff;position:relative;top:270px;float:left;}
+
+.product-24{width:190px;height:370px;background-color:#fff;position:relative;left:110px;top:10px;float:left;}
+.men24-up{width:100%;height:270px;background-image:url('47.jfif');background-size:cover;background-repeat:no-repeat;float:left;}
+.men24-up:hover{width:190px;height:250px;background-image:url('48.jfif');background-size:cover;background-repeat:no-repeat;transition:0.3s;float:left;}
+.men24-down{width:100%;height:100px;background-color:#fff;position:relative;top:270px;float:left;}
+
+/*FEMALE Product*/
+
+#row5{width:100%;height:400px;position:relative;top:140px;float:left;}
+
+.product-25{width:190px;height:370px;background-color:#fff;position:relative;left:10px;top:10px;float:left;}
+.women25-up{width:100%;height:270px;background-image:url('49.jfif');background-size:cover;background-repeat:no-repeat;float:left;}
+.women25-up:hover{width:190px;height:250px;background-image:url('50.jfif');background-size:cover;background-repeat:no-repeat;transition:0.3s;float:left;}
+.women25-down{width:100%;height:100px;background-color:#fff;position:relative;top:270px;float:left;}
+
+.product-26{width:190px;height:370px;background-color:#fff;position:relative;left:30px;top:10px;float:left;}
+.women26-up{width:100%;height:270px;background-image:url('51.jfif');background-size:cover;background-repeat:no-repeat;float:left;}
+.women26-up:hover{width:190px;height:250px;background-image:url('52.jfif');background-size:cover;background-repeat:no-repeat;transition:0.3s;float:left;}
+.women26-down{width:100%;height:100px;background-color:#fff;position:relative;top:270px;float:left;}
+
+.product-27{width:190px;height:370px;background-color:#fff;position:relative;left:50px;top:10px;float:left;}
+.women27-up{width:100%;height:270px;background-image:url('53.jfif');background-size:cover;background-repeat:no-repeat;float:left;}
+.women27-up:hover{width:190px;height:250px;background-image:url('54.jfif');background-size:cover;background-repeat:no-repeat;transition:0.3s;float:left;}
+.women27-down{width:100%;height:100px;background-color:#fff;position:relative;top:270px;float:left;}
+
+.product-28{width:190px;height:370px;background-color:#fff;position:relative;left:70px;top:10px;float:left;}
+.women28-up{width:100%;height:270px;background-image:url('55.jfif');background-size:cover;background-repeat:no-repeat;float:left;}
+.women28-up:hover{width:190px;height:250px;background-image:url('56.jfif');background-size:cover;background-repeat:no-repeat;transition:0.3s;float:left;}
+.women28-down{width:100%;height:100px;background-color:#fff;position:relative;top:270px;float:left;}
+
+.product-29{width:190px;height:370px;background-color:#fff;position:relative;left:90px;top:10px;float:left;}
+.women29-up{width:100%;height:270px;background-image:url('57.jfif');background-size:cover;background-repeat:no-repeat;float:left;}
+.women29-up:hover{width:190px;height:250px;background-image:url('58.jfif');background-size:cover;background-repeat:no-repeat;transition:0.3s;float:left;}
+.women29-down{width:100%;height:100px;background-color:#fff;position:relative;top:270px;float:left;}
+
+.product-30{width:190px;height:370px;background-color:#fff;position:relative;left:110px;top:10px;float:left;}
+.women30-up{width:100%;height:270px;background-image:url('59.jfif');background-size:cover;background-repeat:no-repeat;float:left;}
+.women30-up:hover{width:190px;height:250px;background-image:url('60.jfif');background-size:cover;background-repeat:no-repeat;transition:0.3s;float:left;}
+.women30-down{width:100%;height:100px;background-color:#fff;position:relative;top:270px;float:left;}
+
+#row6{width:100%;height:400px;position:relative;top:170px;float:left;}
+
+.product-31{width:190px;height:370px;background-color:#fff;position:relative;left:10px;top:10px;float:left;}
+.women31-up{width:100%;height:270px;background-image:url('61.jfif');background-size:cover;background-repeat:no-repeat;float:left;}
+.women31-up:hover{width:190px;height:250px;background-image:url('62.jfif');background-size:cover;background-repeat:no-repeat;transition:0.3s;float:left;}
+.women31-down{width:100%;height:100px;background-color:#fff;position:relative;top:270px;float:left;}
+
+.product-32{width:190px;height:370px;background-color:#fff;position:relative;left:30px;top:10px;float:left;}
+.women32-up{width:100%;height:270px;background-image:url('63.jfif');background-size:cover;background-repeat:no-repeat;float:left;}
+.women32-up:hover{width:190px;height:250px;background-image:url('64.jfif');background-size:cover;background-repeat:no-repeat;transition:0.3s;float:left;}
+.women32-down{width:100%;height:100px;background-color:#fff;position:relative;top:270px;float:left;}
+
+.product-33{width:190px;height:370px;background-color:#fff;position:relative;left:50px;top:10px;float:left;}
+.women33-up{width:100%;height:270px;background-image:url('65.jfif');background-size:cover;background-repeat:no-repeat;float:left;}
+.women33-up:hover{width:190px;height:250px;background-image:url('66.jfif');background-size:cover;background-repeat:no-repeat;transition:0.3s;float:left;}
+.women33-down{width:100%;height:100px;background-color:#fff;position:relative;top:270px;float:left;}
+
+.product-34{width:190px;height:370px;background-color:#fff;position:relative;left:70px;top:10px;float:left;}
+.women34-up{width:100%;height:270px;background-image:url('67.jfif');background-size:cover;background-repeat:no-repeat;float:left;}
+.women34-up:hover{width:190px;height:250px;background-image:url('68.jfif');background-size:cover;background-repeat:no-repeat;transition:0.3s;float:left;}
+.women34-down{width:100%;height:100px;background-color:#fff;position:relative;top:270px;float:left;}
+
+.product-35{width:190px;height:370px;background-color:#fff;position:relative;left:90px;top:10px;float:left;}
+.women35-up{width:100%;height:270px;background-image:url('69.jfif');background-size:cover;background-repeat:no-repeat;float:left;}
+.women35-up:hover{width:190px;height:250px;background-image:url('70.jfif');background-size:cover;background-repeat:no-repeat;transition:0.3s;float:left;}
+.women35-down{width:100%;height:100px;background-color:#fff;position:relative;top:270px;float:left;}
+
+.product-36{width:190px;height:370px;background-color:#fff;position:relative;left:110px;top:10px;float:left;}
+.women36-up{width:100%;height:270px;background-image:url('71.jfif');background-size:cover;background-repeat:no-repeat;float:left;}
+.women36-up:hover{width:190px;height:250px;background-image:url('72.jfif');background-size:cover;background-repeat:no-repeat;transition:0.3s;float:left;}
+.women36-down{width:100%;height:100px;background-color:#fff;position:relative;top:270px;float:left;}
+
+#row7{width:100%;height:400px;position:relative;top:200px;float:left;}
+
+.product-37{width:190px;height:370px;background-color:#fff;position:relative;left:10px;top:10px;float:left;}
+.women37-up{width:100%;height:270px;background-image:url('73.jfif');background-size:cover;background-repeat:no-repeat;float:left;}
+.women37-up:hover{width:190px;height:250px;background-image:url('74.jfif');background-size:cover;background-repeat:no-repeat;transition:0.3s;float:left;}
+.women37-down{width:100%;height:100px;background-color:#fff;position:relative;top:270px;float:left;}
+
+.product-38{width:190px;height:370px;background-color:#fff;position:relative;left:30px;top:10px;float:left;}
+.women38-up{width:100%;height:270px;background-image:url('75.jfif');background-size:cover;background-repeat:no-repeat;float:left;}
+.women38-up:hover{width:190px;height:250px;background-image:url('76.jfif');background-size:cover;background-repeat:no-repeat;transition:0.3s;float:left;}
+.women38-down{width:100%;height:100px;background-color:#fff;position:relative;top:270px;float:left;}
+
+.product-39{width:190px;height:370px;background-color:#fff;position:relative;left:50px;top:10px;float:left;}
+.women39-up{width:100%;height:270px;background-image:url('77.jfif');background-size:cover;background-repeat:no-repeat;float:left;}
+.women39-up:hover{width:190px;height:250px;background-image:url('78.jfif');background-size:cover;background-repeat:no-repeat;transition:0.3s;float:left;}
+.women39-down{width:100%;height:100px;background-color:#fff;position:relative;top:270px;float:left;}
+
+.product-40{width:190px;height:370px;background-color:#fff;position:relative;left:70px;top:10px;float:left;}
+.women40-up{width:100%;height:270px;background-image:url('79.jfif');background-size:cover;background-repeat:no-repeat;float:left;}
+.women40-up:hover{width:190px;height:250px;background-image:url('80.jfif');background-size:cover;background-repeat:no-repeat;transition:0.3s;float:left;}
+.women40-down{width:100%;height:100px;background-color:#fff;position:relative;top:270px;float:left;}
+
+.product-41{width:190px;height:370px;background-color:#fff;position:relative;left:90px;top:10px;float:left;}
+.women41-up{width:100%;height:270px;background-image:url('81.jfif');background-size:cover;background-repeat:no-repeat;float:left;}
+.women41-up:hover{width:190px;height:250px;background-image:url('82.jfif');background-size:cover;background-repeat:no-repeat;transition:0.3s;float:left;}
+.women41-down{width:100%;height:100px;background-color:#fff;position:relative;top:270px;float:left;}
+
+.product-42{width:190px;height:370px;background-color:#fff;position:relative;left:110px;top:10px;float:left;}
+.women42-up{width:100%;height:270px;background-image:url('83.jfif');background-size:cover;background-repeat:no-repeat;float:left;}
+.women42-up:hover{width:190px;height:250px;background-image:url('84.jfif');background-size:cover;background-repeat:no-repeat;transition:0.3s;float:left;}
+.women42-down{width:100%;height:100px;background-color:#fff;position:relative;top:270px;float:left;}
+
+#row8{width:100%;height:400px;position:relative;top:230px;float:left;}
+
+.product-43{width:190px;height:370px;background-color:#fff;position:relative;left:10px;top:10px;float:left;}
+.women43-up{width:100%;height:270px;background-image:url('85.jfif');background-size:cover;background-repeat:no-repeat;float:left;}
+.women43-up:hover{width:190px;height:250px;background-image:url('86.jfif');background-size:cover;background-repeat:no-repeat;transition:0.3s;float:left;}
+.women43-down{width:100%;height:100px;background-color:#fff;position:relative;top:270px;float:left;}
+
+.product-44{width:190px;height:370px;background-color:#fff;position:relative;left:30px;top:10px;float:left;}
+.women44-up{width:100%;height:270px;background-image:url('87.jfif');background-size:cover;background-repeat:no-repeat;float:left;}
+.women44-up:hover{width:190px;height:250px;background-image:url('88.jfif');background-size:cover;background-repeat:no-repeat;transition:0.3s;float:left;}
+.women44-down{width:100%;height:100px;background-color:#fff;position:relative;top:270px;float:left;}
+
+.product-45{width:190px;height:370px;background-color:#fff;position:relative;left:50px;top:10px;float:left;}
+.women45-up{width:100%;height:270px;background-image:url('89.jfif');background-size:cover;background-repeat:no-repeat;float:left;}
+.women45-up:hover{width:190px;height:250px;background-image:url('90.jfif');background-size:cover;background-repeat:no-repeat;transition:0.3s;float:left;}
+.women45-down{width:100%;height:100px;background-color:#fff;position:relative;top:270px;float:left;}
+
+.product-46{width:190px;height:370px;background-color:#fff;position:relative;left:70px;top:10px;float:left;}
+.women46-up{width:100%;height:270px;background-image:url('91.jfif');background-size:cover;background-repeat:no-repeat;float:left;}
+.women46-up:hover{width:190px;height:250px;background-image:url('92.jfif');background-size:cover;background-repeat:no-repeat;transition:0.3s;float:left;}
+.women46-down{width:100%;height:100px;background-color:#fff;position:relative;top:270px;float:left;}
+
+.product-47{width:190px;height:370px;background-color:#fff;position:relative;left:90px;top:10px;float:left;}
+.women47-up{width:100%;height:270px;background-image:url('93.jfif');background-size:cover;background-repeat:no-repeat;float:left;}
+.women47-up:hover{width:190px;height:250px;background-image:url('94.jfif');background-size:cover;background-repeat:no-repeat;transition:0.3s;float:left;}
+.women47-down{width:100%;height:100px;background-color:#fff;position:relative;top:270px;float:left;}
+
+.product-48{width:190px;height:370px;background-color:#fff;position:relative;left:110px;top:10px;float:left;}
+.women48-up{width:100%;height:270px;background-image:url('95.jfif');background-size:cover;background-repeat:no-repeat;float:left;}
+.women48-up:hover{width:190px;height:250px;background-image:url('96.jfif');background-size:cover;background-repeat:no-repeat;transition:0.3s;float:left;}
+.women48-down{width:100%;height:100px;background-color:#fff;position:relative;top:270px;float:left;}
+
+
+/* FOOTER */
+footer{width:100%;height:100%;background-color:#fff;position:relative;top:80px;float:left;}
+#footer-cart{width:100%;height:500px;background-color:rgb(52, 38, 38);float:left;}
+
+.col-1{width:250px;height:330px;background-color:#fff;position:relative;top:80px;left:50px;float:left;}
+.col-1-up{width:100%;height:100px;background-color:rgb(52, 38, 38);float:left;}
+.col-1-down{width:100%;height:230px;background-color:rgb(52, 38, 38);float:left;}
+
+.col-2{width:250px;height:330px;background-color:#fff;position:relative;top:80px;left:100px;float:left;}
+.col-2-up{width:100%;height:100px;background-color:rgb(52, 38, 38);float:left;}
+.col-2-down{width:100%;height:230px;background-color:rgb(52, 38, 38);float:left;}
+
+.col-3{width:250px;height:330px;background-color:#fff;position:relative;top:80px;left:150px;float:left;}
+.col-3-up{width:100%;height:100px;background-color:rgb(52, 38, 38);float:left;}
+.col-3-down{width:100%;height:230px;background-color:rgb(52, 38, 38);float:left;}
+
+.col-4{width:250px;height:330px;background-color:#fff;position:relative;top:80px;left:200px;float:left;}
+.col-4-up{width:100%;height:100px;background-color:rgb(52, 38, 38);float:left;}
+.col-4-down{width:100%;height:230px;background-color:rgb(52, 38, 38);float:left;}
+
+.footer-bottom{width:100%;height:80px;color:white;position:relative;top:450px;right:450px;}
+
+.men-section{width:100%;height:1750px;background-color:burlywood;position:relative;top:20px;margin:0px;float:left;}
+.women-section{width:100%;height:1750px;background-color:burlywood;position:relative;top:20px;margin:0px;float:left;}
+
+#row5-women{width:100%;height:400px;position:relative;top:30px;float:left;}
+#row6-women{width:100%;height:400px;position:relative;top:60px;float:left;}
+#row7-women{width:100%;height:400px;position:relative;top:90px;float:left;}
+#row8-women{width:100%;height:400px;position:relative;top:110px;float:left;}
+
+
+
+#wrapper{width:100%;height:100%;background-color: white;float:left;}
+.login-box{width:650px;height:450;background-color:black;float:left;}

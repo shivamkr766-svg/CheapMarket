@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cheapest Market Iteam</title>
+    <link href="cheap_market.css" rel="stylesheet"/>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!--Header-->
+    <div class="header">
+        <div class="logo"></div>
+        <ul class="menu">
+            <li class="active" onclick="showCategory('home',this)"><a href="cheap_market.html">Home</a></li>
+            <li onclick="showCategory('Men',this)"><a href="men.html">Men</a></li>
+            <li onclick="showCategory('Women',this)"><a href="women.html">Women</a></li>
+            <li onclick="showCategory('kids',this)"><a href="">Kids</a></li>
+        </ul>
+    
+    <!--Login / Logout-->
+     
+    <span id="log_page"><i class="fa-solid fa-user" style="position:relative;right:10px;"></i>Log In</span>
+    </div>
+    
+    <!--Section Product-->
+    <section class="men-section">
+      <!--MEN Product-->
+        <div id="row1">
+            <div class="product-1">
+            <div class="men1-up">
+              <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                <div class="men1-down"
+                    data-id="men1"
+                    data-name="Roadster Men Casual Shirt"
+                    data-price="799"
+                    data-brand="Roadster"
+                    data-desc="Men casual cotton shirt"
+                    onclick="openProduct(this)">
+
+ <div class="product-fav">
+   <button class="cart-btn">Add to Cart</button>
+ </div>
+
+ <div class="product-info">
+   <h4>Roadster</h4>
+   <p>Men Casual Shirt</p>
+   <div class="price">
+     <span>₹799</span>
+     <span class="old">₹1599</span>
+     <span class="off">50% OFF</span>
+   </div>
+ </div>
+                </div>
+            </div>
+        </div>
+        <div class="product-2">
+            <div class="men2-up">
+              <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                <div class="men2-down"
+                    data-id="men2"
+                    data-name="Roadster Men Casual Shirt"
+                    data-price="799"
+                    data-brand="Roadster"
+                    data-desc="Men casual cotton shirt"
+                    onclick="openProduct(this)">
+
+ <div class="product-fav">
+   <button class="cart-btn">Add to Cart</button>
+ </div>
+
+ <div class="product-info">
+   <h4>Roadster</h4>
+   <p>Men Casual Shirt</p>
+   <div class="price">
+     <span>₹799</span>
+     <span class="old">₹1599</span>
+     <span class="off">50% OFF</span>
+   </div>
+ </div></div>
+           </div></div>
+            <div class="product-3">
+            <div class="men3-up">
+              <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                <div class="men3-down"
+                data-id="men3"
+                    data-name="H&M Men Casual Shirt"
+                    data-price="799"
+                    data-brand="Roadster"
+                    data-desc="Men casual cotton shirt"
+                    onclick="openProduct(this)">
+
+ <div class="product-fav">
+   <button class="cart-btn">Add to Cart</button>
+ </div>
+
+ <div class="product-info">
+   <h4>H&M</h4>
+   <p>Men Casual Shirt</p>
+   <div class="price">
+     <span>₹799</span>
+     <span class="old">₹1599</span>
+     <span class="off">50% OFF</span>
+   </div>
+ </div></div>
+            </div></div>
+            <div class="product-4">
+            <div class="men4-up">
+              <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                <div class="men4-down"
+                data-id="men4"
+                    data-name="Redtape Men Casual Shirt"
+                    data-price="799"
+                    data-brand="Roadster"
+                    data-desc="Men casual cotton shirt"
+                    onclick="openProduct(this)">
+
+ <div class="product-fav">
+  <button class="cart-btn">Add to Cart</button>
+ </div>
+
+ <div class="product-info">
+   <h4>Redtape</h4>
+   <p>Men Casual Shirt</p>
+   <div class="price">
+     <span>₹799</span>
+     <span class="old">₹1599</span>
+     <span class="off">50% OFF</span>
+   </div>
+ </div></div>
+            </div></div>
+            <div class="product-5">
+            <div class="men5-up">
+              <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                <div class="men5-down"
+                    data-id="men5"
+                    data-name="Redtape Men Casual Shirt"
+                    data-price="799"
+                    data-brand="Roadster"
+                    data-desc="Men casual cotton shirt"
+                    onclick="openProduct(this)">
+
+ <div class="product-fav">
+   <button class="cart-btn">Add to Cart</button>
+ </div>
+
+ <div class="product-info">
+   <h4>Redtape</h4>
+   <p>Men Casual Shirt</p>
+   <div class="price">
+     <span>₹799</span>
+     <span class="old">₹1599</span>
+     <span class="off">50% OFF</span>
+   </div>
+ </div></div>
+            </div></div>
+            <div class="product-6">
+            <div class="men6-up">
+              <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                <div class="men6-down"
+                    data-id="men5"
+                    data-name="Roadster Men Casual Shirt"
+                    data-price="799"
+                    data-brand="Roadster"
+                    data-desc="Men casual cotton shirt"
+                    onclick="openProduct(this)">
+
+ <div class="product-fav">
+   <button class="cart-btn">Add to Cart</button>
+ </div>
+
+ <div class="product-info">
+   <h4>Roadster</h4>
+   <p>Men Casual Shirt</p>
+   <div class="price">
+     <span>₹799</span>
+     <span class="old">₹1599</span>
+     <span class="off">50% OFF</span>
+   </div>
+ </div></div>
+            </div></div>
+        </div>
+        <div id="row2">
+            <div class="product-7">
+            <div class="men7-up">
+              <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                <div class="men7-down"
+                data-id="men7"
+                    data-name="Roadster Men Casual Shirt"
+                    data-price="799"
+                    data-brand="Roadster"
+                    data-desc="Men casual cotton shirt"
+                    onclick="openProduct(this)">
+
+ <div class="product-fav">
+   <button class="cart-btn">Add to Cart</button>
+ </div>
+
+ <div class="product-info">
+   <h4>Roadster</h4>
+   <p>Men Casual Shirt</p>
+   <div class="price">
+     <span>₹799</span>
+     <span class="old">₹1599</span>
+     <span class="off">50% OFF</span>
+   </div>
+ </div></div>
+            </div></div>
+            <div class="product-8">
+            <div class="men8-up">
+              <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                <div class="men8-down"
+                data-id="men8"
+                    data-name="H&M Men Casual Shirt"
+                    data-price="799"
+                    data-brand="Roadster"
+                    data-desc="Men casual cotton shirt"
+                    onclick="openProduct(this)">
+
+ <div class="product-fav">
+   <button class="cart-btn">Add to Cart</button>
+ </div>
+
+ <div class="product-info">
+   <h4>H&M</h4>
+   <p>Men Casual Shirt</p>
+   <div class="price">
+     <span>₹799</span>
+     <span class="old">₹1599</span>
+     <span class="off">50% OFF</span>
+   </div>
+ </div></div>
+            </div></div>
+            <div class="product-9">
+            <div class="men9-up">
+              <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                <div class="men9-down"
+                data-id="men9"
+                    data-name="H&M Men Casual Shirt"
+                    data-price="799"
+                    data-brand="Roadster"
+                    data-desc="Men casual cotton shirt"
+                    onclick="openProduct(this)">
+
+ <div class="product-fav">
+   <button class="cart-btn">Add to Cart</button>
+ </div>
+
+ <div class="product-info">
+   <h4>H&M</h4>
+   <p>Men Casual Shirt</p>
+   <div class="price">
+     <span>₹799</span>
+     <span class="old">₹1599</span>
+     <span class="off">50% OFF</span>
+   </div>
+ </div></div>
+            </div></div>
+            <div class="product-10">
+            <div class="men10-up">
+              <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                <div class="men10-down"
+                data-id="men10"
+                    data-name="Redtape Men Casual Shirt"
+                    data-price="799"
+                    data-brand="Roadster"
+                    data-desc="Men casual cotton shirt"
+                    onclick="openProduct(this)">
+
+ <div class="product-fav">
+   <button class="cart-btn">Add to Cart</button>
+ </div>
+
+ <div class="product-info">
+   <h4>Redtape</h4>
+   <p>Men Casual Shirt</p>
+   <div class="price">
+     <span>₹799</span>
+     <span class="old">₹1599</span>
+     <span class="off">50% OFF</span>
+   </div>
+ </div></div>
+            </div></div>
+            <div class="product-11">
+            <div class="men11-up">
+              <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                <div class="men11-down"
+                data-id="men11"
+                    data-name="Roadster Men Casual Shirt"
+                    data-price="799"
+                    data-brand="Roadster"
+                    data-desc="Men casual cotton shirt"
+                    onclick="openProduct(this)">
+
+ <div class="product-fav">
+   <button class="cart-btn">Add to Cart</button>
+ </div>
+
+ <div class="product-info">
+   <h4>Roadster</h4>
+   <p>Men Casual Shirt</p>
+   <div class="price">
+     <span>₹799</span>
+     <span class="old">₹1599</span>
+     <span class="off">50% OFF</span>
+   </div>
+ </div></div>
+            </div></div>
+            <div class="product-12">
+            <div class="men12-up">
+              <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                <div class="men12-down"
+                data-id="men12"
+                    data-name="Zara Men Casual Shirt"
+                    data-price="799"
+                    data-brand="Roadster"
+                    data-desc="Men casual cotton shirt"
+                    onclick="openProduct(this)">
+
+ <div class="product-fav">
+   <button class="cart-btn">Add to Cart</button>
+ </div>
+
+ <div class="product-info">
+   <h4>Zara</h4>
+   <p>Men Casual Shirt</p>
+   <div class="price">
+     <span>₹799</span>
+     <span class="old">₹1599</span>
+     <span class="off">50% OFF</span>
+   </div>
+ </div></div>
+            </div></div>
+        </div>
+        <div id="row3">
+            <div class="product-13">
+            <div class="men13-up">
+              <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                <div class="men13-down"
+                data-id="men13"
+                    data-name="Levi's Men Casual Jeans"
+                    data-price="639"
+                    data-brand="Levi's"
+                    data-desc="Men casual jeans"
+                    onclick="openProduct(this)">
+
+ <div class="product-fav">
+   <button class="cart-btn">Add to Cart</button>
+ </div>
+
+ <div class="product-info">
+   <h4>Levi's</h4>
+   <p>Men Casual Jeans</p>
+   <div class="price">
+     <span>₹639</span>
+     <span class="old">₹1599</span>
+     <span class="off">60% OFF</span>
+   </div>
+ </div></div>
+            </div></div>
+            <div class="product-14">
+            <div class="men14-up">
+              <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                <div class="men14-down"
+                data-id="men14"
+                    data-name="Wrangier Men Casual Jeans"
+                    data-price="639"
+                    data-brand="Wrangier"
+                    data-desc="Men casual Jeans"
+                    onclick="openProduct(this)">
+
+ <div class="product-fav">
+   <button class="cart-btn">Add to Cart</button>
+ </div>
+
+ <div class="product-info">
+   <h4>Wrangier</h4>
+   <p>Men Casual Jeans</p>
+   <div class="price">
+     <span>₹639</span>
+     <span class="old">₹1599</span>
+     <span class="off">60% OFF</span>
+   </div>
+ </div></div>
+            </div></div>
+            <div class="product-15">
+            <div class="men15-up">
+              <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                <div class="men15-down"
+                data-id="men15"
+                    data-name="Pepe Men Casual Jeans"
+                    data-price="639"
+                    data-brand="Pepe Jeans"
+                    data-desc="Men casual Jeans"
+                    onclick="openProduct(this)">
+
+ <div class="product-fav">
+   <button class="cart-btn">Add to Cart</button>
+ </div>
+
+ <div class="product-info">
+   <h4>Pepe Jeans</h4>
+   <p>Men Casual Jeans</p>
+   <div class="price">
+     <span>₹639</span>
+     <span class="old">₹1599</span>
+     <span class="off">60% OFF</span>
+   </div>
+ </div></div>
+            </div></div>
+            <div class="product-16">
+            <div class="men16-up">
+              <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                <div class="men16-down"
+                data-id="men16"
+                    data-name="Calvin Klein Men Casual Jeans"
+                    data-price="639"
+                    data-brand="Calvin Klein"
+                    data-desc="Men casual Jeans"
+                    onclick="openProduct(this)">
+
+ <div class="product-fav">
+   <button class="cart-btn">Add to Cart</button>
+ </div>
+
+ <div class="product-info">
+   <h4>Calvin Klein</h4>
+   <p>Men Casual Jeans</p>
+   <div class="price">
+     <span>₹639</span>
+     <span class="old">₹1599</span>
+     <span class="off">60% OFF</span>
+   </div>
+ </div></div>
+            </div></div>
+            <div class="product-17">
+            <div class="men17-up">
+              <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                <div class="men17-down"
+                data-id="men17"
+                    data-name="Hilfiger Men Casual Jeans"
+                    data-price="639"
+                    data-brand="Hilfiger"
+                    data-desc="Men casual Jeans"
+                    onclick="openProduct(this)">
+
+ <div class="product-fav">
+   <button class="cart-btn">Add to Cart</button>
+ </div>
+
+ <div class="product-info">
+   <h4>Hilfiger</h4>
+   <p>Men Casual Jeans</p>
+   <div class="price">
+     <span>₹639</span>
+     <span class="old">₹1599</span>
+     <span class="off">60% OFF</span>
+   </div>
+ </div></div>
+            </div></div>
+            <div class="product-18">
+            <div class="men18-up">
+              <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                <div class="men18-down"
+                data-id="men18"
+                    data-name="Levi's Men Casual Jeans"
+                    data-price="639"
+                    data-brand="Levi's Jeans"
+                    data-desc="Men casual jeans"
+                    onclick="openProduct(this)">
+
+ <div class="product-fav">
+   <button class="cart-btn">Add to Cart</button>
+ </div>
+
+ <div class="product-info">
+   <h4>Levi's</h4>
+   <p>Men Casual Jeans</p>
+   <div class="price">
+     <span>₹639</span>
+     <span class="old">₹1599</span>
+     <span class="off">60% OFF</span>
+   </div>
+ </div></div>
+            </div></div>
+        </div>
+        <div id="row4">
+            <div class="product-19">
+            <div class="men19-up">
+              <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                <div class="men19-down"
+                data-id="men19"
+                    data-name="Wrangler Men Casual Jeans"
+                    data-price="639"
+                    data-brand="Wrangier"
+                    data-desc="Men casual jeans"
+                    onclick="openProduct(this)">
+
+ <div class="product-fav">
+   <button class="cart-btn">Add to Cart</button>
+ </div>
+
+ <div class="product-info">
+   <h4>Wrangler</h4>
+   <p>Men Casual Jeans</p>
+   <div class="price">
+     <span>₹639</span>
+     <span class="old">₹1599</span>
+     <span class="off">60% OFF</span>
+   </div>
+ </div></div>
+            </div></div>
+            <div class="product-20">
+            <div class="men20-up">
+              <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                <div class="men20-down"
+                data-id="men20"
+                    data-name="Pepe Men Casual Jeans"
+                    data-price="639"
+                    data-brand="Pepe"
+                    data-desc="Men casual Jeans"
+                    onclick="openProduct(this)">
+
+ <div class="product-fav">
+   <button class="cart-btn">Add to Cart</button>
+ </div>
+
+ <div class="product-info">
+   <h4>Pepe</h4>
+   <p>Men Casual Jeans</p>
+   <div class="price">
+     <span>₹639</span>
+     <span class="old">₹1599</span>
+     <span class="off">60% OFF</span>
+   </div>
+ </div></div>
+            </div></div>
+            <div class="product-21">
+            <div class="men21-up">
+              <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                <div class="men21-down"
+                data-id="men21"
+                    data-name="Calvin Klein Men Casual Jeans"
+                    data-price="639"
+                    data-brand="Calvin Klein"
+                    data-desc="Men casual Jeans"
+                    onclick="openProduct(this)">
+
+ <div class="product-fav">
+   <button class="cart-btn">Add to Cart</button>
+ </div>
+
+ <div class="product-info">
+   <h4>Calvin Klein</h4>
+   <p>Men Casual Jeans</p>
+   <div class="price">
+     <span>₹639</span>
+     <span class="old">₹1599</span>
+     <span class="off">60% OFF</span>
+   </div>
+ </div></div>
+            </div></div>
+            <div class="product-22">
+            <div class="men22-up">
+              <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                <div class="men22-down"
+                data-id="men22"
+                    data-name="Hilfiger Men Casual jeans"
+                    data-price="639"
+                    data-brand="Hilfiger"
+                    data-desc="Men casual Jeans"
+                    onclick="openProduct(this)">
+
+ <div class="product-fav">
+   <button class="cart-btn">Add to Cart</button>
+ </div>
+
+ <div class="product-info">
+   <h4>Hilfiger</h4>
+   <p>Men Casual Jeans</p>
+   <div class="price">
+     <span>₹639</span>
+     <span class="old">₹1599</span>
+     <span class="off">60% OFF</span>
+   </div>
+ </div></div>
+            </div></div>
+            <div class="product-23">
+            <div class="men23-up">
+              <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                <div class="men23-down"
+                data-id="men23"
+                    data-name="Tommy Hilfiger Men Casual Jeans"
+                    data-price="639"
+                    data-brand="Tommy Hilfiger"
+                    data-desc="Men casual jeans"
+                    onclick="openProduct(this)">
+
+ <div class="product-fav">
+   <button class="cart-btn">Add to Cart</button>
+ </div>
+
+ <div class="product-info">
+   <h4>Tommy Hilfiger</h4>
+   <p>Men Casual Jeans</p>
+   <div class="price">
+     <span>₹6d39</span>
+     <span clasds="old">₹1599</span>
+     <span class="off">60% OFF</span>
+   </div>
+ </div></div>
+            </div></div>
+            <div class="product-24">
+            <div class="men24-up">
+              <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                <div class="men24-down"
+                data-id="men24"
+                    data-name="Levi's Men Casual Jeans"
+                    data-price="639"
+                    data-brand="Levi's"
+                    data-desc="Men casual Jeans
+                    onclick="openProduct(this)">
+
+ <div class="product-fav">
+   <button class="cart-btn">Add to Cart</button>
+ </div>
+
+ <div class="product-info">
+   <h4>Levi's</h4>
+   <p>Men Casual Jeans</p>
+   <div class="price">
+     <span>₹639</span>
+     <span class="old">₹1599</span>
+     <span class="off">60% OFF</span>
+   </div>
+ </div></div>
+            </div></div>
+        </div>
+    </section>
+    <!--Footer-->
+    <footer>
+        <div id="footer-cart">
+          <div class="col-1">
+            <div class="col-1-up">
+              <h3 style="color:white;position:relative;top:70px;left:20px;">ONLINE SHOPPING</h3>
+            </div>
+            <div class="col-1-down">
+              <h4 style="color:white;position:relative;top:10px;left:20px;">Men</h4><br>
+              <h4 style="color:white;position:relative;top:10px;left:20px;">Women</h4><br>
+              <h4 style="color:white;position:relative;top:10px;left:20px;">Kids</h4><br>
+            </div>
+          </div>
+          <div class="col-2">
+            <div class="col-2-up">
+              <h3 style="color:white;position:relative;top:70px;left:20px;">CUSTOMER POLICIES</h3>
+            </div>
+            <div class="col-2-down">
+              <h4 style="color:white;position:relative;top:10px;left:20px;">Contact Us</h4><br>
+              <h4 style="color:white;position:relative;top:10px;left:20px;">FAQ</h4><br>
+            </div>
+          </div>
+          <div class="col-3">
+            <div class="col-3-up">
+              <h3 style="color:white;position:relative;top:70px;left:20px;">USEFUL LINKS</h3>
+            </div>
+            <div class="col-3-down">
+              <h4 style="color:white;position:relative;top:10px;left:20px;">Blog</h4><br>
+              <h4 style="color:white;position:relative;top:10px;left:20px;">Careers</h4><br>
+            </div>
+          </div>
+          <div class="col-4">
+            <div class="col-4-up">
+              <h3 style="color:white;position:relative;top:70px;left:20px;">KEEP IN TOUCH</h3>
+            </div>
+            <div class="col-4-down">
+              <h4 style="color:white;position:relative;top:10px;left:20px;"><i class="fa-brands fa-instagram"></i>Instagram</h4><br>
+              <h4 style="color:white;position:relative;top:10px;left:20px;"><i class="fa-brands fa-facebook"></i>Facebook</h4><br>x
+            </div>
+          </div>
+          <div class="footer-bottom">
+            @ 2026 Cheap-Market | Designed by Shivam.
+          </div>
+        </div>
+    </footer>
+    
+</body>
+</html>
